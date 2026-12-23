@@ -32,7 +32,7 @@ hr { border-color: var(--slate); border-width: 2px; }
 
 /***** NAVBAR *****/
 .navbar {
-    background-color: var(--midnight);
+    background-color: var(--charcoal);
     border-radius: 0;
 }
 .navbar .navbar-brand {
