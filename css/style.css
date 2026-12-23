@@ -112,3 +112,43 @@ hr { border-color: var(--slate); border-width: 2px; }
 .navbar .nav-link:hover {
     box-shadow: inset 0 -3px 0 var(--tomato);
 }
+/* Buttons */
+.btn-primary, .btn-primary:focus {
+  background-color: #BB4430 !important;
+  border-color: #BB4430 !important;
+  color: #fff !important;
+}
+.btn-primary:hover {
+  background-color: #240115 !important;
+  border-color: #EFE6DD !important;
+}
+
+/* Blue slate banner that keeps the contour lines */
+.jumbotron {
+  background-color: #476A6F;
+  background-blend-mode: screen;
+  border-bottom: 8px solid #BB4430;
+}
+
+/* Green panels under the project images */
+.card { border: none; }
+.card-body { background-color: #3F4531; }
+.card-title { color: #EFE6DD; }
+
+/* Red section headings on other pages */
+h3, h4 { color: #BB4430; }
+
+/* Blue banner that keeps the contour lines */
+.jumbotron {
+    background-color: var(--slate);
+    background-blend-mode: screen;
+    border-bottom: 8px solid var(--tomato);
+}
+
+/* Violet panels under the project images */
+.card { border: none; }
+.card-body { background-color: var(--midnight); }
+.card-title { color: var(--linen); }
+
+/* Red section headings */
+h3, h4 { color: var(--tomato); }
