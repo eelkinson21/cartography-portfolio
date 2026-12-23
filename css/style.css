@@ -18,23 +18,23 @@ h1, h2, h3, h4, h5, h6,
 }
 
 body {
-    background-color: var(--tan);
-    color: var(--evergreen);
+    background-color: var(--linen);
+    color: var(--midnight);
 }
 
-h1, h2, h3, h4, h5, h6 { color: var(--pine-teal); }
+h1, h2, h3, h4, h5, h6 { color: var(--midnight); }
 p { font-size: 20px; }
-a { color: var(--pine-teal); }
-a:hover { color: var(--granite); }
+a { color: var(--slate); }
+a:hover { color: var(--tomato); }
 .container { padding: 25px 0; }
 .resume h3 { font-weight: bold; }
-hr { border-color: var(--granite); border-width: 2px; }
+hr { border-color: var(--slate); border-width: 2px; }
 #about-world { max-width: 100%; }
 .img-responsive { width: 100%; }
 
 /***** NAVBAR *****/
 .navbar {
-    background-color: var(--evergreen);
+    background-color: var(--midnight);
     border-radius: 0;
 }
 .navbar .navbar-brand {
@@ -51,13 +51,13 @@ hr { border-color: var(--granite); border-width: 2px; }
 .navbar .nav-link:hover,
 .navbar .nav-link:focus,
 .navbar .nav-link.active {
-    color: var(--tan-2);
+    color: var(--linen);
     text-decoration: none;
 }
 .navbar-toggler {
     color: #fff;
     fill: #fff;
-    background-color: var(--granite);
+    background-color: var(--slate);
     border: 1px solid #fff;
     border-radius: 4px;
     font-size: 16px;
@@ -66,14 +66,14 @@ hr { border-color: var(--granite); border-width: 2px; }
 }
 .navbar-toggler:hover,
 .navbar-toggler:focus {
-    background-color: var(--tan-2);
-    color: var(--evergreen);
-    fill: var(--evergreen);
+    background-color: var(--linen);
+    color: var(--midnight);
+    fill: var(--midnight);
 }
 
 /*** JUMBOTRON ***/
 .jumbotron {
-    background-color: var(--evergreen);
+    background-color: var(--charcoal);
     background-image: url("../assets/contour-lines.png");
     text-align: center;
     color: #fff;
@@ -91,20 +91,26 @@ hr { border-color: var(--granite); border-width: 2px; }
 /*** CARDS AND BUTTONS ***/
 .card {
     background-color: #fff;
-    border: 1px solid var(--khaki-beige);
+    border: 1px solid var(--slate);
     width: 100%;
 }
-.card:hover { border-color: var(--grey-olive); }
+.card:hover { border-color: var(--tomato); }
 
 .btn-primary,
 .btn-primary:focus {
-    background-color: var(--pine-teal);
-    border-color: var(--pine-teal);
+    background-color: var(--tomato);
+    border-color: var(--tomato);
     color: #fff;
 }
 .btn-primary:hover,
 .btn-primary:active {
-    background-color: var(--granite);
-    border-color: var(--granite);
+    background-color: var(--midnight);
+    border-color: var(--midnight);
     color: #fff;
+}
+
+/* Red underline on the current and hovered page */
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    box-shadow: inset 0 -3px 0 var(--tomato);
 }
