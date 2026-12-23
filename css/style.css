@@ -1,122 +1,110 @@
-/***** NAVBAR *****/
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap');
 
+:root {
+    --khaki-beige: #C6B097;
+    --tan: #CFB59A;
+    --tan-2: #D2B8A0;
+    --grey-olive: #8F8771;
+    --granite: #435543;
+    --pine-teal: #2A3F31;
+    --evergreen: #26382C;
+}
+
+/***** BASIC STYLES *****/
+body,
+h1, h2, h3, h4, h5, h6,
+.btn, .navbar {
+    font-family: "Source Sans 3", sans-serif;
+}
+
+body {
+    background-color: var(--tan);
+    color: var(--evergreen);
+}
+
+h1, h2, h3, h4, h5, h6 { color: var(--pine-teal); }
+p { font-size: 20px; }
+a { color: var(--pine-teal); }
+a:hover { color: var(--granite); }
+.container { padding: 25px 0; }
+.resume h3 { font-weight: bold; }
+hr { border-color: var(--granite); border-width: 2px; }
+#about-world { max-width: 100%; }
+.img-responsive { width: 100%; }
+
+/***** NAVBAR *****/
 .navbar {
-    background-color: #26382C;
+    background-color: var(--evergreen);
     border-radius: 0;
 }
-
-/* Navbar title */
-.navbar-default .navbar-brand {
-    color: white;
-    font-size: px;
+.navbar .navbar-brand {
+    color: #fff;
     font-weight: bold;
 }
-
-/* Navbar hover effects */
-.navbar-default .navbar-brand:hover,
-.navbar-default .navbar-brand:focus,
-.navbar-default .navbar-nav > li > a:hover,
-.navbar-default .navbar-nav > li > a:focus {
-    color: #ebd122;
-    text-decoration: none;
-}
-
-/* Navbar links */
-.navbar-default .navbar-nav > li > a {
+.navbar .nav-link {
     color: #fff;
-    font-size: 16px;
+    font-size: 18px;
     padding: 10px;
 }
-
-/* Navbar collapsed styles */
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus,
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link.active {
+    color: var(--tan-2);
+    text-decoration: none;
+}
 .navbar-toggler {
     color: #fff;
-    border-color: #fff;
-    background-color: #863ee3;
-    border-radius: 4px;
-    border: 1px solid;
     fill: #fff;
+    background-color: var(--granite);
+    border: 1px solid #fff;
+    border-radius: 4px;
     font-size: 16px;
     position: relative;
     margin-right: 10px;
 }
-
 .navbar-toggler:hover,
 .navbar-toggler:focus {
-    background-color: #ebd122;
-    color: #242424;
-    fill: #242424;
-    border-color: #fff;
-
+    background-color: var(--tan-2);
+    color: var(--evergreen);
+    fill: var(--evergreen);
 }
 
 /*** JUMBOTRON ***/
-
 .jumbotron {
+    background-color: var(--evergreen);
     background-image: url("../assets/contour-lines.png");
     text-align: center;
     color: #fff;
     padding: 3%;
-    border-radius: 0px;
+    border-radius: 0;
 }
-
+.jumbotron h1,
+.jumbotron h2,
+.jumbotron p { color: #fff; }
 .jumbotron h2 {
     font-size: 36px;
     font-weight: bold;
 }
 
-.img-responsive{
-    width:100%;
-}
-
-/*** CARD ***/
-
+/*** CARDS AND BUTTONS ***/
 .card {
     background-color: #fff;
-    border-color: #cccccc;
-    border-width: 1px;
+    border: 1px solid var(--khaki-beige);
     width: 100%;
 }
+.card:hover { border-color: var(--grey-olive); }
 
-.card:hover {
-    border-color: #ebd122;
+.btn-primary,
+.btn-primary:focus {
+    background-color: var(--pine-teal);
+    border-color: var(--pine-teal);
+    color: #fff;
 }
-
-/*** Basic Text Styles ***/
-
-#about-world {
-    max-width: 100%;
-}
-
-.resume h3 {
-    font-weight: bold;
-}
-
-
-hr {
-    border-color: white;
-    border-width: 2px;
-}
-
-p {
-    font-size: 20px;
-}
-
-a {
-    color: #26382C;
-}
-
-a:hover {
-    color: #ebd122;
-}
-
-.container{
-    padding:25px 0;
-}
-
-body {
-
-    font-family: 'Georgia', serif;
-    background-color: #f7f1fa;
-    color: #242424;
+.btn-primary:hover,
+.btn-primary:active {
+    background-color: var(--granite);
+    border-color: var(--granite);
+    color: #fff;
 }
