@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Alata&display=swap');
 :root {
     --space-indigo: #212842;
     --alabaster-grey: #E7E7E7;
@@ -10,7 +9,7 @@
 
 /***** BASIC STYLES *****/
 body, h1, h2, h3, h4, h5, h6, .btn, .navbar {
-    font-family: "Source Sans 3", sans-serif;
+    font-family: "Alata", sans-serif;
 }
 body {
     background-color: var(--alabaster-grey);
@@ -97,4 +96,7 @@ hr { border-color: var(--slate-grey); border-width: 2px; }
     background-color: var(--slate-grey);
     border-color: var(--space-indigo);
     color: var(--space-indigo);
+}
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-weight: 400 !important;
 }
