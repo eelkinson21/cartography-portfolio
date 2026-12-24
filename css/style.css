@@ -100,3 +100,30 @@ hr { border-color: var(--slate-grey); border-width: 2px; }
 h1, h2, h3, h4, h5, h6, .navbar-brand {
     font-weight: 400 !important;
 }
+
+.jumbotron {
+    padding: 10px 0;
+    margin-bottom: 0;
+    min-height: 0;
+    height: auto;
+}
+.jumbotron .container {
+    padding: 15px 0;
+}
+
+/* Bigger name */
+.jumbotron h1,
+.jumbotron h2 {
+    font-size: 72px;
+    margin-bottom: 4px;
+}
+.jumbotron p {
+    font-size: 26px;
+    margin-bottom: 0;
+}
+
+/* Keep the name from being too big on phones */
+@media (max-width: 600px) {
+    .jumbotron h1,
+    .jumbotron h2 { font-size: 44px; }
+}
