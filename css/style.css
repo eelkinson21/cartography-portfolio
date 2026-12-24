@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Alata&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
 :root {
     --space-indigo: #212842;
     --alabaster-grey: #E7E7E7;
@@ -11,6 +12,8 @@
 body, h1, h2, h3, h4, h5, h6, .btn, .navbar {
     font-family: "Alata", sans-serif;
 }
+
+
 body {
     background-color: var(--alabaster-grey);
     color: var(--space-indigo);
@@ -126,4 +129,8 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 @media (max-width: 600px) {
     .jumbotron h1,
     .jumbotron h2 { font-size: 44px; }
+}
+.jumbotron h1,
+.jumbotron h2 {
+    font-family: "Lora", serif;
 }
