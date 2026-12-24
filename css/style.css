@@ -1,154 +1,100 @@
 @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap');
 
 :root {
-    --tomato: #BB4430;
-    --midnight: #240115;
-    --slate: #476A6F;
-    --linen: #EFE6DD;
-    --charcoal: #3F4531;
+    --space-indigo: #212842;
+    --alabaster-grey: #E7E7E7;
+    --ash-grey: #AABBB5;
+    --slate-grey: #7A8EA7;
+    --bright-snow: #FAFBFC;
 }
 
 /***** BASIC STYLES *****/
-body,
-h1, h2, h3, h4, h5, h6,
-.btn, .navbar {
+body, h1, h2, h3, h4, h5, h6, .btn, .navbar {
     font-family: "Source Sans 3", sans-serif;
 }
-
 body {
-    background-color: var(--linen);
-    color: var(--midnight);
+    background-color: var(--alabaster-grey);
+    color: var(--space-indigo);
 }
-
-h1, h2, h3, h4, h5, h6 { color: var(--midnight); }
+h1, h2, h3, h4, h5, h6 { color: var(--space-indigo); }
 p { font-size: 20px; }
-a { color: var(--slate); }
-a:hover { color: var(--tomato); }
+a { color: var(--space-indigo); }
+a:hover { color: var(--slate-grey); }
 .container { padding: 25px 0; }
 .resume h3 { font-weight: bold; }
-hr { border-color: var(--slate); border-width: 2px; }
+hr { border-color: var(--slate-grey); border-width: 2px; }
 #about-world { max-width: 100%; }
 .img-responsive { width: 100%; }
 
 /***** NAVBAR *****/
 .navbar {
-    background-color: var(--charcoal);
+    background-color: var(--space-indigo);
     border-radius: 0;
 }
 .navbar .navbar-brand {
-    color: #fff;
+    color: var(--bright-snow);
     font-weight: bold;
 }
 .navbar .nav-link {
-    color: #fff;
+    color: var(--bright-snow);
     font-size: 18px;
     padding: 10px;
 }
 .navbar .navbar-brand:hover,
-.navbar .navbar-brand:focus,
 .navbar .nav-link:hover,
 .navbar .nav-link:focus,
 .navbar .nav-link.active {
-    color: var(--linen);
-    text-decoration: none;
+    color: var(--ash-grey);
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    box-shadow: inset 0 -3px 0 var(--ash-grey);
 }
 .navbar-toggler {
-    color: #fff;
-    fill: #fff;
-    background-color: var(--slate);
-    border: 1px solid #fff;
-    border-radius: 4px;
-    font-size: 16px;
-    position: relative;
-    margin-right: 10px;
-}
-.navbar-toggler:hover,
-.navbar-toggler:focus {
-    background-color: var(--linen);
-    color: var(--midnight);
-    fill: var(--midnight);
+    color: var(--bright-snow);
+    fill: var(--bright-snow);
+    border: 1px solid var(--bright-snow);
+    background-color: var(--slate-grey);
 }
 
-/*** JUMBOTRON ***/
+/***** BANNER *****/
 .jumbotron {
-    background-color: var(--charcoal);
+    background-color: var(--space-indigo);
     background-image: url("../assets/contour-lines.png");
-    text-align: center;
-    color: #fff;
-    padding: 3%;
+    background-blend-mode: screen;
+    border-bottom: 8px solid var(--slate-grey);
     border-radius: 0;
+    text-align: center;
+    padding: 3%;
 }
 .jumbotron h1,
 .jumbotron h2,
-.jumbotron p { color: #fff; }
+.jumbotron p { color: var(--bright-snow); }
 .jumbotron h2 {
     font-size: 36px;
     font-weight: bold;
 }
 
-/*** CARDS AND BUTTONS ***/
+/***** CARDS *****/
 .card {
-    background-color: #fff;
-    border: 1px solid var(--slate);
+    background-color: var(--bright-snow);
+    border: 2px solid var(--ash-grey);
     width: 100%;
 }
-.card:hover { border-color: var(--tomato); }
+.card:hover { border-color: var(--slate-grey); }
+.card-body { background-color: var(--ash-grey); }
+.card-title { color: var(--space-indigo); }
 
+/***** BUTTONS *****/
 .btn-primary,
 .btn-primary:focus {
-    background-color: var(--tomato);
-    border-color: var(--tomato);
-    color: #fff;
+    background-color: var(--space-indigo);
+    border-color: var(--space-indigo);
+    color: var(--bright-snow);
 }
 .btn-primary:hover,
 .btn-primary:active {
-    background-color: var(--midnight);
-    border-color: var(--midnight);
-    color: #fff;
+    background-color: var(--slate-grey);
+    border-color: var(--space-indigo);
+    color: var(--space-indigo);
 }
-
-/* Red underline on the current and hovered page */
-.navbar .nav-link.active,
-.navbar .nav-link:hover {
-    box-shadow: inset 0 -3px 0 var(--tomato);
-}
-/* Buttons */
-.btn-primary, .btn-primary:focus {
-  background-color: #BB4430 !important;
-  border-color: #BB4430 !important;
-  color: #fff !important;
-}
-.btn-primary:hover {
-  background-color: #240115 !important;
-  border-color: #EFE6DD !important;
-}
-
-/* Blue slate banner that keeps the contour lines */
-.jumbotron {
-  background-color: #476A6F;
-  background-blend-mode: screen;
-  border-bottom: 8px solid #BB4430;
-}
-
-/* Green panels under the project images */
-.card { border: none; }
-.card-body { background-color: #3F4531; }
-.card-title { color: #EFE6DD; }
-
-/* Red section headings on other pages */
-h3, h4 { color: #BB4430; }
-
-/* Blue banner that keeps the contour lines */
-.jumbotron {
-    background-color: var(--slate);
-    background-blend-mode: screen;
-    border-bottom: 8px solid var(--tomato);
-}
-
-/* Violet panels under the project images */
-.card { border: none; }
-.card-body { background-color: var(--midnight); }
-.card-title { color: var(--linen); }
-
-/* Red section headings */
-h3, h4 { color: var(--tomato); }
