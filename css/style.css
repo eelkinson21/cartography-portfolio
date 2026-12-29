@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Alata&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
-:root {
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');:root {
     --space-indigo: #212842;
     --alabaster-grey: #E7E7E7;
     --ash-grey: #AABBB5;
@@ -115,22 +114,21 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 }
 
 /* Bigger name */
+/* Name in the banner */
 .jumbotron h1,
 .jumbotron h2 {
-    font-size: 72px;
+    font-family: "Anton", sans-serif;
+    font-size: 52px;
+    letter-spacing: 1px;
     margin-bottom: 4px;
 }
 .jumbotron p {
-    font-size: 26px;
+    font-size: 24px;
     margin-bottom: 0;
 }
 
-/* Keep the name from being too big on phones */
+/* Smaller name on phones */
 @media (max-width: 600px) {
     .jumbotron h1,
-    .jumbotron h2 { font-size: 44px; }
-}
-.jumbotron h1,
-.jumbotron h2 {
-    font-family: "Lora", serif;
+    .jumbotron h2 { font-size: 36px; }
 }
